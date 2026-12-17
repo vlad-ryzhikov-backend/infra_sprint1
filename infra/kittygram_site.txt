@@ -1,0 +1,4 @@
+name_kittygram: https://duckdns.org;
+name_taski: https://vlad-taski.duckdns.org;
+login: Vlad;
+password: vlad1997;
