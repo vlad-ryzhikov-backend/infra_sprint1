@@ -1,4 +1,5 @@
-name_kittygram: https://duckdns.org;
+name_kittygram: https://vlad-kittygram.duckdns.org;
 name_taski: https://vlad-taski.duckdns.org;
+IP: 89.169.137.179;
 login: Vlad;
 password: vlad1997;
